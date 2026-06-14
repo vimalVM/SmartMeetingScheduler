@@ -13,3 +13,7 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# Firebase Functions
+functions/node_modules/
+node_modules/
