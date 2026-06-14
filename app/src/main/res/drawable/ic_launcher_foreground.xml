@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Stylized Calendar Silhouette -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,35h48c2.2,0 4,1.8 4,4v36c0,2.2 -1.8,4 -4,4h-48c-2.2,0 -4,-1.8 -4,-4v-36c0,-2.2 1.8,-4 4,-4z M34,43h40v30h-40v-30z M40,31h4v8h-4z M64,31h4v8h-4z" />
+    <!-- Smart Pulse/Sync Line -->
+    <path
+        android:fillColor="#42A5F5"
+        android:pathData="M26,54h12l4,-8l8,16l8,-16l4,8h12v4h-14l-4,-8l-8,16l-8,-16l-4,8h-10z" />
+</vector>

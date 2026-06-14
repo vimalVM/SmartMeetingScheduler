@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1094209560707",
+    "project_id": "smartmeetingscheduler-af24a",
+    "storage_bucket": "smartmeetingscheduler-af24a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1094209560707:android:ba48263f65eaf27eec7bb6",
+        "android_client_info": {
+          "package_name": "com.meetscheduler"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1094209560707-25djv5r97dtjkgaipdq5b823c7bifpap.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.meetscheduler",
+            "certificate_hash": "ff65d9b0ec6b1de0a651cef2a61d3daea2ff9d03"
+          }
+        },
+        {
+          "client_id": "1094209560707-4rfukqbqta84c9ggm7ia4jqml0mfd77n.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBgy5kp3OY1D4DOVO9V21NYGZDAkGm5JkQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1094209560707-4rfukqbqta84c9ggm7ia4jqml0mfd77n.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
